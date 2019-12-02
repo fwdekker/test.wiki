@@ -1,3 +1,3 @@
 * sidebar
-* [DDG](duckduckgo.com)
+* [DDG](https://duckduckgo.com)
 * [Home](Home)
